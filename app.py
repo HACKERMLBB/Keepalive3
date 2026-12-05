@@ -148,7 +148,7 @@ def home():
     
     # Search වෙලා කිසිම එකක් නැත්නම් පෙන්නන message එක
     if not cards:
-        cards = f"<p style='text-align:center; grid-column:1/-1; padding:40px; font-size:18px;'>😢 '{search_query}' වලට කිසිම video එකක් හම්බුනේ නෑ බන්</p>"
+        cards = f"<p style='text-align:center; grid-column:1/-1; padding:40px; font-size:18px;'>😢 '{search_query}' not yet</p>"
 
     html = f"""
     <!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MLBB Videos</title>
@@ -172,7 +172,7 @@ def home():
     </style></head>
     <body><header><h1>🎬 CAM4 FULL VIDEOS</h1><p>Total: {len(videos)} Videos • Page {page}/{total_pages}</p>
     <form class="search-box" action="/" method="get">
-        <input type="text" name="search" placeholder="🔍 Video එකක් හොයන්න..." value="{search_query}">
+        <input type="text" name="search" placeholder="🔍 Video finding ..." value="{search_query}">
         <button type="submit">Search</button>
         <a href="/" class="clear-btn">✖ Clear</a>
     </form>
